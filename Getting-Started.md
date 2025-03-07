@@ -88,6 +88,14 @@ To build and run this project on a Linux system, ensure the following dependenci
    ./GEEP --help
    ```
 
+## On Windows
+
+Work in progress ...
+
+## On macOS
+
+Work in progress ...
+
 # Troubleshooting
 - If CMake cannot find Qt, ensure the `CMAKE_PREFIX_PATH` is correctly set in the `CMakeLists.txt` file.
 - If CUDA is not detected, verify that the CUDA Toolkit is installed and the `PATH` and `LD_LIBRARY_PATH` environment variables are correctly configured.
