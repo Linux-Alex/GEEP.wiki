@@ -6,7 +6,7 @@ To build and run this project on a Linux system, ensure the following dependenci
 
 1. **CMake**
    - CMake is required to configure and generate the build system.
-   - Install CMake using your package manager:
+   - Install [CMake](https://cmake.org/) using your package manager:
      ```bash
      sudo apt update
      sudo apt install cmake
